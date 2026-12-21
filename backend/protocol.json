@@ -1,0 +1,7 @@
+[
+ {"id":"R1","name":"Equipment ID label","rule":"Label is fully visible and readable"},
+ {"id":"R2","name":"Pressure gauge","rule":"Gauge face and needle are visible"},
+ {"id":"R3","name":"Belt guard","rule":"Guard is shown in place; note visible damage"},
+ {"id":"R4","name":"Hoses and cables","rule":"Visible hoses and cables; note cracks or loose ends"},
+ {"id":"R5","name":"Surrounding area","rule":"Floor around unit; note obstructions or spills"}
+]
